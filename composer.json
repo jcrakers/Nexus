@@ -1,0 +1,12 @@
+{
+    "name": "Nexus",
+    "description": "Nexus is a modern, responsive, and accessible WordPress theme.",
+    "version": "1.0.0",
+    "author": "John Jutras",
+    "author_url": "https://john.jutras.net",
+    "license": "GPL-2.0-or-later",
+    "require": {
+        "php": ">= 7.2",
+        "wordpress": ">= 5.6"
+    }
+}
